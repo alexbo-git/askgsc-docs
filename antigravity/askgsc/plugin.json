@@ -1,0 +1,16 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "askgsc",
+  "displayName": "AskGSC",
+  "version": "1.0.0",
+  "description": "Connect Google Search Console to your AI assistant and analyze search performance, SEO opportunities and traffic changes with 11 read-only tools.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "List my Google Search Console properties and summarize the last 28 days of search performance.",
+    "Find high-impression, low-CTR queries and suggest SEO improvements based on my actual search data.",
+    "Compare the last 28 days with the previous period and identify pages losing organic traffic."
+  ],
+  "author": {"name": "KALYVOX SASU", "url": "https://askgsc.app"},
+  "homepage": "https://askgsc.app",
+  "keywords": ["seo", "google-search-console", "analytics", "search-performance", "mcp"]
+}
