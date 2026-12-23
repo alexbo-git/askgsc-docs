@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "askgsc",
+  "version": "1.0.0",
+  "description": "Analyze Google Search Console data in Copilot with 11 read-only MCP tools, then turn search performance evidence into actionable SEO improvements for your codebase.",
+  "author": {
+    "name": "AskGSC",
+    "url": "https://askgsc.app"
+  },
+  "homepage": "https://askgsc.app",
+  "repository": "https://github.com/alexbo-git/askgsc-docs",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "google-search-console",
+    "analytics",
+    "mcp",
+    "web-development"
+  ]
+}
